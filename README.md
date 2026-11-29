@@ -94,9 +94,27 @@ python code/plot_paper_figures.py --results results_reproduced
 
 即可启用等预算代价间隔筛选（`--anchor_rank` 亦支持 `confidence`、`angle` 或默认的 `original`）。
 
+## 引用
+
+如果本仓库或其中的分析对您有帮助，欢迎引用：
+
+```bibtex
+@software{lu_dpgs_anchor_2026,
+  author  = {陆柏毓},
+  title   = {面向高斯表面重建的小视差深度锚点可辨识性分析},
+  year    = {2026},
+  version = {0.1.0},
+  url     = {https://github.com/VisUser-Cloud/dpgs-anchor-identifiability}
+}
+```
+
+仓库根目录的 `CITATION.cff` 会被 GitHub 自动识别，可直接点右侧「Cite this repository」导出 BibTeX / APA。
+
+## 许可
+
+本仓库自有代码与文档采用 [MIT 许可证](LICENSE)；`code/upstream/` 下的文件来自 DP-GS，遵循其原始许可证（见 `code/upstream/LICENSE.md`）。
+
 ## 参考
 
 - [DP-GS](https://github.com/hanl2010/DP-GS) — 深度传播与高斯表面重建基线
 - [DTU MVS Dataset](https://roboimagedata.compute.dtu.dk/?page_id=36) — 实拍评测数据与真值点云
-
-`code/upstream/` 中的文件遵循其原始许可证（见 `code/upstream/LICENSE.md`）。

@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "若本仓库或其中的分析对您的研究有帮助，请按以下格式引用。"
+type: software
+title: "面向高斯表面重建的小视差深度锚点可辨识性分析"
+abstract: "稀疏视角、短基线条件下的深度锚点可辨识性研究：固定局部法线、沿视线双向扰动候选深度，以最优备选与当前深度的匹配代价差衡量可辨识性，并在三相机受控仿真与 DTU scan24 / scan83 实拍数据上评估锚点筛选、深度传播与网格评价的一致性。"
+authors:
+  - family-names: 陆
+    given-names: 柏毓
+repository-code: "https://github.com/VisUser-Cloud/dpgs-anchor-identifiability"
+url: "https://github.com/VisUser-Cloud/dpgs-anchor-identifiability"
+license: MIT
+version: 0.1.0
+date-released: 2026-11-29
+keywords:
+  - 三维重建
+  - 高斯表面重建
+  - 深度锚点
+  - 多视图立体
+  - DTU
+  - 稀疏视角
