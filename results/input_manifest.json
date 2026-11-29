@@ -1,0 +1,202 @@
+{
+  "data/large_overlap/scan24/cameras.npz": {
+    "bytes": 95354,
+    "sha256": "a2aca767d84999ea76e3c002de0e21fe189b9d28c43b211862a3e31339b72705"
+  },
+  "data/large_overlap/scan24/dense/fused.ply": {
+    "bytes": 3930799,
+    "sha256": "8193cd5ca0f4d27c6e4843c4041f67d0d84f0951114b5ada135a422b2b4c7be8"
+  },
+  "data/large_overlap/scan24/images/0023.png": {
+    "bytes": 3472029,
+    "sha256": "c26da718125a5fb63455696aaa925a7043f172cd737119b0c9b4ea426d145041"
+  },
+  "data/large_overlap/scan24/images/0024.png": {
+    "bytes": 3474655,
+    "sha256": "698aa1e6f0e1c1660739fc5a291f2a07e8bcc4e8e9db78cfe89d2283ae1f0fc4"
+  },
+  "data/large_overlap/scan24/images/0033.png": {
+    "bytes": 3639879,
+    "sha256": "888e143c311924360e793aa4d09bd2a1fc24a59c3c8532472715d2975d344112"
+  },
+  "data/large_overlap/scan24/normals_metric3d/0023.npy": {
+    "bytes": 5417372,
+    "sha256": "0e9332dea3262e52d4da2179900924e556c248488fd6e8882204199e39641a75"
+  },
+  "data/large_overlap/scan24/normals_metric3d/0024.npy": {
+    "bytes": 5417372,
+    "sha256": "3b540cb42f42d02a55f452d80d987e7d70f88f53daacb78bfeb3bbeb59a7420a"
+  },
+  "data/large_overlap/scan24/normals_metric3d/0033.npy": {
+    "bytes": 5417372,
+    "sha256": "d19944a3dab22e2bdc71294305a5dc7c12ee2dc456eafcfed075a107503f74cf"
+  },
+  "data/large_overlap/scan24/sparse/0/cameras.bin": {
+    "bytes": 176,
+    "sha256": "38912611710a0f75f3d2f819737aa16cfe2a1a59674b2016c72eaf22cc4c46b5"
+  },
+  "data/large_overlap/scan24/sparse/0/images.bin": {
+    "bytes": 766211,
+    "sha256": "8fab2f070216231329b064570f3107730c9818ddadde11cdb30bc72a14df9049"
+  },
+  "data/large_overlap/scan24/sparse/0/points3D.bin": {
+    "bytes": 29250,
+    "sha256": "9321f0ba984d473bbdfc66af233682dcc2050005ea5ebe78dd4ee81fd20578b9"
+  },
+  "data/large_overlap/scan83/cameras.npz": {
+    "bytes": 124574,
+    "sha256": "f57a896d48d428901edee27168fade86b6b59b611375214611b26e19f0484b8d"
+  },
+  "data/large_overlap/scan83/dense/fused.ply": {
+    "bytes": 366636,
+    "sha256": "c42dd3e1636c69bbc3c165e3ca358ab0a8377f05442afba752651b192411cb30"
+  },
+  "data/large_overlap/scan83/images/0023.png": {
+    "bytes": 3192063,
+    "sha256": "390cadbdc48e364a1f583cda63c75fe66558792b2c8cc135c9024a60415f3cbd"
+  },
+  "data/large_overlap/scan83/images/0024.png": {
+    "bytes": 3205346,
+    "sha256": "f828ef6b2f032878408c89187a103af609b25ca35dfd230a081105d2d0212b6b"
+  },
+  "data/large_overlap/scan83/images/0033.png": {
+    "bytes": 2923597,
+    "sha256": "f16ccb2bfe1af3e8141ab07caaf221e16c7a5154428696ba6c11ccf205d3ff0d"
+  },
+  "data/large_overlap/scan83/normals_metric3d/0023.npy": {
+    "bytes": 5417372,
+    "sha256": "f34e1c8cd34978a928d4c05645636ad713d7953df7ce0964bdc7f61c54d70839"
+  },
+  "data/large_overlap/scan83/normals_metric3d/0024.npy": {
+    "bytes": 5417372,
+    "sha256": "db39910244cee886d8b24c2c7dce90ef23c2f187a4851ad8a9de81b5116c3e03"
+  },
+  "data/large_overlap/scan83/normals_metric3d/0033.npy": {
+    "bytes": 5417372,
+    "sha256": "104a6282d945d5688f2a11451b2975e5ed0cb7f71be2dd9a19548cfabbd254ab"
+  },
+  "data/large_overlap/scan83/sparse/0/cameras.bin": {
+    "bytes": 176,
+    "sha256": "d28bcc75621152b1589496e7e0d8f49c7b517ce9c744c4ce416ed5c91a6435b5"
+  },
+  "data/large_overlap/scan83/sparse/0/images.bin": {
+    "bytes": 208931,
+    "sha256": "46e749804a86f6422289ef77a290a18bcaf9886e7cd8c22a2a3fcc82fe7d26df"
+  },
+  "data/large_overlap/scan83/sparse/0/points3D.bin": {
+    "bytes": 21308,
+    "sha256": "0fbfe4b92bc88c9b5c7f590b37f45d6c82c30b32037e8dd6a9377dd424d2a18d"
+  },
+  "data/ObsMask/ObsMask24_10.mat": {
+    "bytes": 1352543,
+    "sha256": "dbe3cec174f53a93e94aa90405019a5275c6aa1d71fdf48be7852419a082d815"
+  },
+  "data/ObsMask/ObsMask83_10.mat": {
+    "bytes": 2345217,
+    "sha256": "fb4673fdb68a8fdd1fcb1f80e7ea439a1117b0309bb1ed571980dfd8effc11c7"
+  },
+  "data/ObsMask/Plane24.mat": {
+    "bytes": 207,
+    "sha256": "930b93699cae3c8dba4f5a9c683a39cbc8b94292b6c642fbaadb68f6de58f2ce"
+  },
+  "data/ObsMask/Plane83.mat": {
+    "bytes": 207,
+    "sha256": "ede1a4430238827441bcfc6f3462f0e4cb67fa5e28cdcb7b807c9eddb64f628e"
+  },
+  "data/Points/stl/stl024_total.ply": {
+    "bytes": 139567352,
+    "sha256": "963f2893d40d72957acdeb0affcd8aaa888408b180f5a62b62af747554ba4665"
+  },
+  "data/Points/stl/stl083_total.ply": {
+    "bytes": 123033038,
+    "sha256": "30b163232639c7e97dac1c182623f9d38f20e29614703f618021f683bdc0b33e"
+  },
+  "data/small_overlap/scan24/cameras.npz": {
+    "bytes": 95354,
+    "sha256": "a2aca767d84999ea76e3c002de0e21fe189b9d28c43b211862a3e31339b72705"
+  },
+  "data/small_overlap/scan24/dense/fused.ply": {
+    "bytes": 664257,
+    "sha256": "c25053ebfd6aeab6ffd62c7c0e6309daadb000ed37961b7d42216d16f418b802"
+  },
+  "data/small_overlap/scan24/images/0022.png": {
+    "bytes": 3209183,
+    "sha256": "cdef4dfb0c18627e6358d972ecfe06b4d11fcc63753cc7632b8c4961aa19250d"
+  },
+  "data/small_overlap/scan24/images/0025.png": {
+    "bytes": 3162137,
+    "sha256": "e309a91685bc4781fad3a9597b31db6ecb59c07391566cf7cc6231bde0f4fb6c"
+  },
+  "data/small_overlap/scan24/images/0028.png": {
+    "bytes": 2669257,
+    "sha256": "74ab3a24479b124addb2157d33099d0d46b8e576d8c07bb12201fc1240f075e9"
+  },
+  "data/small_overlap/scan24/normals_metric3d/0022.npy": {
+    "bytes": 5417372,
+    "sha256": "965d6389a3945e695415d65b6efc78db2d19073491f150cf4cde715c824560b3"
+  },
+  "data/small_overlap/scan24/normals_metric3d/0025.npy": {
+    "bytes": 5417372,
+    "sha256": "23e34a5ed5625cf6255556fe72c3d2626458f5a7340498650ebf2f8747f4daa4"
+  },
+  "data/small_overlap/scan24/normals_metric3d/0028.npy": {
+    "bytes": 5417372,
+    "sha256": "14c3513c4fc74c03c6d21dd428466cea66fcabd16747763594629f70ebf4b74c"
+  },
+  "data/small_overlap/scan24/sparse/0/cameras.bin": {
+    "bytes": 176,
+    "sha256": "38912611710a0f75f3d2f819737aa16cfe2a1a59674b2016c72eaf22cc4c46b5"
+  },
+  "data/small_overlap/scan24/sparse/0/images.bin": {
+    "bytes": 865331,
+    "sha256": "e5f567925e83d7ad5cfa97b008136d281ec691c9e243e3d2463e84efb65d93cf"
+  },
+  "data/small_overlap/scan24/sparse/0/points3D.bin": {
+    "bytes": 83,
+    "sha256": "df111b0083f30a98a50c1cf5ba48958bf9ca56b27a8cc59547c529f6b740933c"
+  },
+  "data/small_overlap/scan83/cameras.npz": {
+    "bytes": 124574,
+    "sha256": "f57a896d48d428901edee27168fade86b6b59b611375214611b26e19f0484b8d"
+  },
+  "data/small_overlap/scan83/dense/fused.ply": {
+    "bytes": 93962,
+    "sha256": "9b976204609e835fca15dd450559a87378f757cf0cf61240067b845b19171a21"
+  },
+  "data/small_overlap/scan83/images/0022.png": {
+    "bytes": 3137215,
+    "sha256": "5c412345f95b185291c195f2c8213193ee473f66aa9d2897deae3cbc54162ed1"
+  },
+  "data/small_overlap/scan83/images/0025.png": {
+    "bytes": 3218126,
+    "sha256": "0f3f43fbea652f5dd8d7e965331364b8b3fdc5e07c4aaf779d782c2651d97104"
+  },
+  "data/small_overlap/scan83/images/0028.png": {
+    "bytes": 3010614,
+    "sha256": "47c5333eb6769a10630192147c8b48c6628a4a82b14ee8d5ef61ec4b88789c29"
+  },
+  "data/small_overlap/scan83/normals_metric3d/0022.npy": {
+    "bytes": 5417372,
+    "sha256": "c953ab1e99ccaf5befbe63dd94f976829aa9d8ffadaa935b3f2f99d82d55e37b"
+  },
+  "data/small_overlap/scan83/normals_metric3d/0025.npy": {
+    "bytes": 5417372,
+    "sha256": "593d5c27258015d210982e83c867dcec6502c7fae80d8ce529e2201cafa1271c"
+  },
+  "data/small_overlap/scan83/normals_metric3d/0028.npy": {
+    "bytes": 5417372,
+    "sha256": "2fba150f73255b4e6059c1365e8fe0500fbe117127df716639723d675880c15c"
+  },
+  "data/small_overlap/scan83/sparse/0/cameras.bin": {
+    "bytes": 176,
+    "sha256": "d28bcc75621152b1589496e7e0d8f49c7b517ce9c744c4ce416ed5c91a6435b5"
+  },
+  "data/small_overlap/scan83/sparse/0/images.bin": {
+    "bytes": 236771,
+    "sha256": "303d4977828ff66ece374f52a7f96cf5fd49ebf2860d8dbd8a88a9d39432ab8a"
+  },
+  "data/small_overlap/scan83/sparse/0/points3D.bin": {
+    "bytes": 833,
+    "sha256": "8d36fc376c596ab4ec57ecfb4627326829d850e820ada06b9dd806dd28febcc0"
+  }
+}

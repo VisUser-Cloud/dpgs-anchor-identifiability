@@ -1,0 +1,1007 @@
+{
+  "dtu_official_resolution": {
+    "totals": {
+      "original": 214461,
+      "scored": 208930,
+      "truth_valid": 168793,
+      "subpixel": 0,
+      "margin_gt_002": 201902
+    },
+    "tables": {
+      "scan24_large_overlap": {
+        "n_valid": 48051,
+        "n_subpixel": 0,
+        "pair_median_range_px": [
+          2.6275806427001953,
+          3.2057840824127197
+        ],
+        "risk_at_70": {
+          "confidence": {
+            "n": 33636,
+            "wrong": 27,
+            "wrong_pct": 0.08027113806635748,
+            "mae_mm": 0.8502254971832169
+          },
+          "angle": {
+            "n": 33636,
+            "wrong": 45,
+            "wrong_pct": 0.1337852301105958,
+            "mae_mm": 0.9728490067927368
+          },
+          "margin": {
+            "n": 33636,
+            "wrong": 26,
+            "wrong_pct": 0.07729813295278867,
+            "mae_mm": 0.8859949423056123
+          }
+        },
+        "risk_subpixel_at_70": {},
+        "propagation": {
+          "confidence": {
+            "common": 920336,
+            "coverage_pct": 66.31033906798062,
+            "common_mae_mm": 1.5911637289620557
+          },
+          "angle": {
+            "common": 920336,
+            "coverage_pct": 54.789587966910766,
+            "common_mae_mm": 2.4394779573036387
+          },
+          "margin": {
+            "common": 920336,
+            "coverage_pct": 66.91340008615157,
+            "common_mae_mm": 1.3752221433673373
+          }
+        }
+      },
+      "scan24_small_overlap": {
+        "n_valid": 44028,
+        "n_subpixel": 0,
+        "pair_median_range_px": [
+          7.409003257751465,
+          13.313030242919922
+        ],
+        "risk_at_70": {
+          "confidence": {
+            "n": 30819,
+            "wrong": 349,
+            "wrong_pct": 1.132418313378111,
+            "mae_mm": 1.0443905962531554
+          },
+          "angle": {
+            "n": 30819,
+            "wrong": 217,
+            "wrong_pct": 0.7041111002952724,
+            "mae_mm": 1.0223480038899064
+          },
+          "margin": {
+            "n": 30819,
+            "wrong": 227,
+            "wrong_pct": 0.7365586164379117,
+            "mae_mm": 1.0133409407134486
+          }
+        },
+        "risk_subpixel_at_70": {},
+        "propagation": {
+          "confidence": {
+            "common": 462874,
+            "coverage_pct": 34.864912910334375,
+            "common_mae_mm": 2.5265871344097177
+          },
+          "angle": {
+            "common": 462874,
+            "coverage_pct": 32.89262463062779,
+            "common_mae_mm": 3.951932738850635
+          },
+          "margin": {
+            "common": 462874,
+            "coverage_pct": 35.88053974461748,
+            "common_mae_mm": 2.4746705727499996
+          }
+        }
+      },
+      "scan83_large_overlap": {
+        "n_valid": 43488,
+        "n_subpixel": 0,
+        "pair_median_range_px": [
+          2.601350784301758,
+          3.125270366668701
+        ],
+        "risk_at_70": {
+          "confidence": {
+            "n": 30442,
+            "wrong": 80,
+            "wrong_pct": 0.262794822941988,
+            "mae_mm": 0.6500472664054003
+          },
+          "angle": {
+            "n": 30442,
+            "wrong": 32,
+            "wrong_pct": 0.10511792917679522,
+            "mae_mm": 0.567041884473318
+          },
+          "margin": {
+            "n": 30442,
+            "wrong": 61,
+            "wrong_pct": 0.20038105249326588,
+            "mae_mm": 0.5614681370308254
+          }
+        },
+        "risk_subpixel_at_70": {},
+        "propagation": {
+          "confidence": {
+            "common": 279192,
+            "coverage_pct": 66.96071282479947,
+            "common_mae_mm": 1.1700552150143249
+          },
+          "angle": {
+            "common": 279192,
+            "coverage_pct": 64.88208511924876,
+            "common_mae_mm": 1.1190465767085314
+          },
+          "margin": {
+            "common": 279192,
+            "coverage_pct": 67.52538815871378,
+            "common_mae_mm": 1.1895095928415478
+          }
+        }
+      },
+      "scan83_small_overlap": {
+        "n_valid": 33226,
+        "n_subpixel": 0,
+        "pair_median_range_px": [
+          7.378925800323486,
+          13.946928977966309
+        ],
+        "risk_at_70": {
+          "confidence": {
+            "n": 23258,
+            "wrong": 111,
+            "wrong_pct": 0.4772551380170264,
+            "mae_mm": 0.6854236216777059
+          },
+          "angle": {
+            "n": 23258,
+            "wrong": 31,
+            "wrong_pct": 0.13328747097772808,
+            "mae_mm": 0.5506906074044208
+          },
+          "margin": {
+            "n": 23258,
+            "wrong": 116,
+            "wrong_pct": 0.49875311720698257,
+            "mae_mm": 0.691395028874307
+          }
+        },
+        "risk_subpixel_at_70": {},
+        "propagation": {
+          "confidence": {
+            "common": 138319,
+            "coverage_pct": 34.46766501077382,
+            "common_mae_mm": 1.4168204923535814
+          },
+          "angle": {
+            "common": 138319,
+            "coverage_pct": 32.676235383214475,
+            "common_mae_mm": 1.4070414461047178
+          },
+          "margin": {
+            "common": 138319,
+            "coverage_pct": 33.651514195299185,
+            "common_mae_mm": 1.4454204961850838
+          }
+        }
+      }
+    }
+  },
+  "dtu_subpixel_resolution": {
+    "totals": {
+      "original": 96506,
+      "scored": 92407,
+      "truth_valid": 52762,
+      "subpixel": 52762,
+      "margin_gt_002": 54906
+    },
+    "tables": {
+      "scan24_large_overlap": {
+        "n_valid": 31286,
+        "n_subpixel": 31286,
+        "pair_median_range_px": [
+          0.6626724600791931,
+          0.7985131740570068
+        ],
+        "risk_at_70": {
+          "confidence": {
+            "n": 21900,
+            "wrong": 9,
+            "wrong_pct": 0.0410958904109589,
+            "mae_mm": 1.7242258245220219
+          },
+          "angle": {
+            "n": 21900,
+            "wrong": 12,
+            "wrong_pct": 0.0547945205479452,
+            "mae_mm": 1.726326619871974
+          },
+          "margin": {
+            "n": 21900,
+            "wrong": 6,
+            "wrong_pct": 0.0273972602739726,
+            "mae_mm": 1.6444027837754605
+          }
+        },
+        "risk_subpixel_at_70": {
+          "confidence": {
+            "n": 21900,
+            "wrong": 9,
+            "wrong_pct": 0.0410958904109589,
+            "mae_mm": 1.7242258245220219
+          },
+          "angle": {
+            "n": 21900,
+            "wrong": 12,
+            "wrong_pct": 0.0547945205479452,
+            "mae_mm": 1.726326619871974
+          },
+          "margin": {
+            "n": 21900,
+            "wrong": 6,
+            "wrong_pct": 0.0273972602739726,
+            "mae_mm": 1.6444027837754605
+          }
+        },
+        "propagation": {
+          "confidence": {
+            "common": 19549,
+            "coverage_pct": 41.851030906277444,
+            "common_mae_mm": 2.3865054951811366
+          },
+          "angle": {
+            "common": 19549,
+            "coverage_pct": 40.895403789051066,
+            "common_mae_mm": 2.6765605707958184
+          },
+          "margin": {
+            "common": 19549,
+            "coverage_pct": 41.834302204006526,
+            "common_mae_mm": 2.0013384201375706
+          }
+        }
+      },
+      "scan83_large_overlap": {
+        "n_valid": 21476,
+        "n_subpixel": 21476,
+        "pair_median_range_px": [
+          0.6544323563575745,
+          0.7851693630218506
+        ],
+        "risk_at_70": {
+          "confidence": {
+            "n": 15034,
+            "wrong": 72,
+            "wrong_pct": 0.4789144605560729,
+            "mae_mm": 1.443319790023498
+          },
+          "angle": {
+            "n": 15034,
+            "wrong": 54,
+            "wrong_pct": 0.35918584541705467,
+            "mae_mm": 1.3066297425330404
+          },
+          "margin": {
+            "n": 15034,
+            "wrong": 92,
+            "wrong_pct": 0.611946255154982,
+            "mae_mm": 1.518953029218883
+          }
+        },
+        "risk_subpixel_at_70": {
+          "confidence": {
+            "n": 15034,
+            "wrong": 72,
+            "wrong_pct": 0.4789144605560729,
+            "mae_mm": 1.443319790023498
+          },
+          "angle": {
+            "n": 15034,
+            "wrong": 54,
+            "wrong_pct": 0.35918584541705467,
+            "mae_mm": 1.3066297425330404
+          },
+          "margin": {
+            "n": 15034,
+            "wrong": 92,
+            "wrong_pct": 0.611946255154982,
+            "mae_mm": 1.518953029218883
+          }
+        },
+        "propagation": {
+          "confidence": {
+            "common": 402,
+            "coverage_pct": 8.241206030150753,
+            "common_mae_mm": 70.42766765023279
+          },
+          "angle": {
+            "common": 402,
+            "coverage_pct": 8.080402010050252,
+            "common_mae_mm": 79.07115237985562
+          },
+          "margin": {
+            "common": 402,
+            "coverage_pct": 8.241206030150753,
+            "common_mae_mm": 71.42350054240418
+          }
+        }
+      }
+    }
+  },
+  "controlled": {
+    "0.0": {
+      "n_seeds": 6,
+      "median_pair_shift_px": 1.52587890625e-05,
+      "candidate_count": 59328,
+      "gate_passed": 0,
+      "gate_pass_pct": 0.0,
+      "original_wrong_pct": 46.763754045307444,
+      "risk_at_70": {
+        "confidence": {
+          "n": 41526,
+          "wrong": 18965,
+          "wrong_pct": 45.67018253624236,
+          "mae_mm": 10.580565476217632
+        },
+        "angle": {
+          "n": 41526,
+          "wrong": 19740,
+          "wrong_pct": 47.53648316717237,
+          "mae_mm": 10.801993274388156
+        },
+        "margin": {
+          "n": 41526,
+          "wrong": 19110,
+          "wrong_pct": 46.01936136396475,
+          "mae_mm": 10.59648766158276
+        }
+      },
+      "per_texture": {
+        "aperiodic": {
+          "confidence": {
+            "n": 13842,
+            "wrong": 6247,
+            "wrong_pct": 45.13076145065742,
+            "mae_mm": 10.486626118680457
+          },
+          "angle": {
+            "n": 13842,
+            "wrong": 6580,
+            "wrong_pct": 47.53648316717237,
+            "mae_mm": 10.801993274388156
+          },
+          "margin": {
+            "n": 13842,
+            "wrong": 6370,
+            "wrong_pct": 46.01936136396475,
+            "mae_mm": 10.59648766158276
+          }
+        },
+        "periodic": {
+          "confidence": {
+            "n": 13842,
+            "wrong": 6467,
+            "wrong_pct": 46.72012714925589,
+            "mae_mm": 10.763650026003925
+          },
+          "angle": {
+            "n": 13842,
+            "wrong": 6580,
+            "wrong_pct": 47.53648316717237,
+            "mae_mm": 10.801993274388156
+          },
+          "margin": {
+            "n": 13842,
+            "wrong": 6370,
+            "wrong_pct": 46.01936136396475,
+            "mae_mm": 10.59648766158276
+          }
+        },
+        "weak": {
+          "confidence": {
+            "n": 13842,
+            "wrong": 6251,
+            "wrong_pct": 45.159659008813755,
+            "mae_mm": 10.491420283968514
+          },
+          "angle": {
+            "n": 13842,
+            "wrong": 6580,
+            "wrong_pct": 47.53648316717237,
+            "mae_mm": 10.801993274388156
+          },
+          "margin": {
+            "n": 13842,
+            "wrong": 6370,
+            "wrong_pct": 46.01936136396475,
+            "mae_mm": 10.59648766158276
+          }
+        }
+      }
+    },
+    "0.03": {
+      "n_seeds": 6,
+      "median_pair_shift_px": 0.18182373046875,
+      "candidate_count": 62835,
+      "gate_passed": 1938,
+      "gate_pass_pct": 3.084268321795178,
+      "original_wrong_pct": 48.0353306278348,
+      "risk_at_70": {
+        "confidence": {
+          "n": 43983,
+          "wrong": 11827,
+          "wrong_pct": 26.889934747516087,
+          "mae_mm": 7.064675162807102
+        },
+        "angle": {
+          "n": 43983,
+          "wrong": 15102,
+          "wrong_pct": 34.33599345201555,
+          "mae_mm": 8.90327787611055
+        },
+        "margin": {
+          "n": 43983,
+          "wrong": 11462,
+          "wrong_pct": 26.06006866289248,
+          "mae_mm": 6.965655349579534
+        }
+      },
+      "per_texture": {
+        "aperiodic": {
+          "confidence": {
+            "n": 14661,
+            "wrong": 3811,
+            "wrong_pct": 25.99413409726485,
+            "mae_mm": 6.960335673571109
+          },
+          "angle": {
+            "n": 14661,
+            "wrong": 5034,
+            "wrong_pct": 34.33599345201555,
+            "mae_mm": 8.90327787611055
+          },
+          "margin": {
+            "n": 14661,
+            "wrong": 3804,
+            "wrong_pct": 25.946388377327605,
+            "mae_mm": 6.956753564192899
+          }
+        },
+        "periodic": {
+          "confidence": {
+            "n": 14661,
+            "wrong": 3800,
+            "wrong_pct": 25.919105108792035,
+            "mae_mm": 6.942345163480071
+          },
+          "angle": {
+            "n": 14661,
+            "wrong": 5034,
+            "wrong_pct": 34.33599345201555,
+            "mae_mm": 8.90327787611055
+          },
+          "margin": {
+            "n": 14661,
+            "wrong": 3799,
+            "wrong_pct": 25.91228429165814,
+            "mae_mm": 6.9450952775101005
+          }
+        },
+        "weak": {
+          "confidence": {
+            "n": 14661,
+            "wrong": 4216,
+            "wrong_pct": 28.75656503649137,
+            "mae_mm": 7.291344651370126
+          },
+          "angle": {
+            "n": 14661,
+            "wrong": 5034,
+            "wrong_pct": 34.33599345201555,
+            "mae_mm": 8.90327787611055
+          },
+          "margin": {
+            "n": 14661,
+            "wrong": 3859,
+            "wrong_pct": 26.3215333196917,
+            "mae_mm": 6.995117207035604
+          }
+        }
+      }
+    },
+    "0.09": {
+      "n_seeds": 6,
+      "median_pair_shift_px": 0.5454559326171875,
+      "candidate_count": 63332,
+      "gate_passed": 16309,
+      "gate_pass_pct": 25.75159477041622,
+      "original_wrong_pct": 43.66828775342639,
+      "risk_at_70": {
+        "confidence": {
+          "n": 44335,
+          "wrong": 8878,
+          "wrong_pct": 20.024811097327166,
+          "mae_mm": 6.338709822556653
+        },
+        "angle": {
+          "n": 44335,
+          "wrong": 14644,
+          "wrong_pct": 33.03033720536822,
+          "mae_mm": 8.13267261803014
+        },
+        "margin": {
+          "n": 44335,
+          "wrong": 8869,
+          "wrong_pct": 20.00451110860494,
+          "mae_mm": 6.339324872700884
+        }
+      },
+      "per_texture": {
+        "aperiodic": {
+          "confidence": {
+            "n": 15411,
+            "wrong": 3550,
+            "wrong_pct": 23.035494127571216,
+            "mae_mm": 6.600003020027989
+          },
+          "angle": {
+            "n": 15411,
+            "wrong": 5392,
+            "wrong_pct": 34.98799558756732,
+            "mae_mm": 8.48402916336238
+          },
+          "margin": {
+            "n": 15411,
+            "wrong": 3551,
+            "wrong_pct": 23.041982999156446,
+            "mae_mm": 6.605059176177728
+          }
+        },
+        "periodic": {
+          "confidence": {
+            "n": 13556,
+            "wrong": 1806,
+            "wrong_pct": 13.322514015933903,
+            "mae_mm": 5.756071027098721
+          },
+          "angle": {
+            "n": 13556,
+            "wrong": 3895,
+            "wrong_pct": 28.732664502803186,
+            "mae_mm": 7.370921966720644
+          },
+          "margin": {
+            "n": 13556,
+            "wrong": 1810,
+            "wrong_pct": 13.352021245205075,
+            "mae_mm": 5.76122636743567
+          }
+        },
+        "weak": {
+          "confidence": {
+            "n": 15368,
+            "wrong": 3522,
+            "wrong_pct": 22.917751171264968,
+            "mae_mm": 6.5906269259531225
+          },
+          "angle": {
+            "n": 15368,
+            "wrong": 5357,
+            "wrong_pct": 34.85814679854243,
+            "mae_mm": 8.45226762772798
+          },
+          "margin": {
+            "n": 15368,
+            "wrong": 3508,
+            "wrong_pct": 22.82665278500781,
+            "mae_mm": 6.582783487126549
+          }
+        }
+      }
+    },
+    "0.2": {
+      "n_seeds": 6,
+      "median_pair_shift_px": 1.2121238708496094,
+      "candidate_count": 50140,
+      "gate_passed": 21724,
+      "gate_pass_pct": 43.326685281212605,
+      "original_wrong_pct": 13.360590347028321,
+      "risk_at_70": {
+        "confidence": {
+          "n": 35097,
+          "wrong": 34,
+          "wrong_pct": 0.09687437672735562,
+          "mae_mm": 4.065676540054926
+        },
+        "angle": {
+          "n": 35097,
+          "wrong": 4576,
+          "wrong_pct": 13.038151408952332,
+          "mae_mm": 5.779960320814397
+        },
+        "margin": {
+          "n": 35097,
+          "wrong": 187,
+          "wrong_pct": 0.5328090720004559,
+          "mae_mm": 4.16132730724437
+        }
+      },
+      "per_texture": {
+        "aperiodic": {
+          "confidence": {
+            "n": 12946,
+            "wrong": 16,
+            "wrong_pct": 0.12359029816159431,
+            "mae_mm": 4.396285015224107
+          },
+          "angle": {
+            "n": 12946,
+            "wrong": 2251,
+            "wrong_pct": 17.3876100726093,
+            "mae_mm": 6.236103531492596
+          },
+          "margin": {
+            "n": 12946,
+            "wrong": 83,
+            "wrong_pct": 0.6411246717132705,
+            "mae_mm": 4.516232561971258
+          }
+        },
+        "periodic": {
+          "confidence": {
+            "n": 9321,
+            "wrong": 0,
+            "wrong_pct": 0.0,
+            "mae_mm": 3.1954599993031447
+          },
+          "angle": {
+            "n": 9321,
+            "wrong": 184,
+            "wrong_pct": 1.974037120480635,
+            "mae_mm": 4.599252673492064
+          },
+          "margin": {
+            "n": 9321,
+            "wrong": 25,
+            "wrong_pct": 0.26821156528269496,
+            "mae_mm": 3.233637264747364
+          }
+        },
+        "weak": {
+          "confidence": {
+            "n": 12830,
+            "wrong": 18,
+            "wrong_pct": 0.1402961808261886,
+            "mae_mm": 4.364291587350883
+          },
+          "angle": {
+            "n": 12830,
+            "wrong": 2141,
+            "wrong_pct": 16.687451286048326,
+            "mae_mm": 6.177477544138755
+          },
+          "margin": {
+            "n": 12830,
+            "wrong": 79,
+            "wrong_pct": 0.6157443491816056,
+            "mae_mm": 4.477180421696461
+          }
+        }
+      }
+    }
+  },
+  "frozen_tsdf": {
+    "scan24/angle": {
+      "metrics": {
+        "mean_d2s": 0.9096223740108156,
+        "mean_s2d": 1.123929121297461,
+        "overall": 1.0167757476541381
+      },
+      "scan": 24,
+      "method": "angle",
+      "split": "large_overlap",
+      "resolution": 8,
+      "calibration_scale_mm": 324.6551818847656,
+      "per_view_anchor_count": [
+        6503,
+        6589,
+        6538
+      ],
+      "directed_pairs": [
+        [
+          "0023",
+          "0024"
+        ],
+        [
+          "0024",
+          "0023"
+        ],
+        [
+          "0033",
+          "0023"
+        ]
+      ],
+      "vertices": 734825,
+      "triangles": 1408350,
+      "propagation_rounds": 10,
+      "volume_voxel_size": 0.002,
+      "tsdf_truncation": 0.01,
+      "depth_truncation": 4,
+      "depth_source": "official COLMAP initialization projected to the three input cameras"
+    },
+    "scan24/confidence": {
+      "metrics": {
+        "mean_d2s": 1.0075176373712555,
+        "mean_s2d": 1.094298686390893,
+        "overall": 1.0509081618810743
+      },
+      "scan": 24,
+      "method": "confidence",
+      "split": "large_overlap",
+      "resolution": 8,
+      "calibration_scale_mm": 324.6551818847656,
+      "per_view_anchor_count": [
+        6503,
+        6589,
+        6538
+      ],
+      "directed_pairs": [
+        [
+          "0023",
+          "0024"
+        ],
+        [
+          "0024",
+          "0023"
+        ],
+        [
+          "0033",
+          "0023"
+        ]
+      ],
+      "vertices": 767318,
+      "triangles": 1473291,
+      "propagation_rounds": 10,
+      "volume_voxel_size": 0.002,
+      "tsdf_truncation": 0.01,
+      "depth_truncation": 4,
+      "depth_source": "official COLMAP initialization projected to the three input cameras"
+    },
+    "scan24/margin": {
+      "metrics": {
+        "mean_d2s": 1.0475417592724618,
+        "mean_s2d": 1.123575359888172,
+        "overall": 1.085558559580317
+      },
+      "scan": 24,
+      "method": "margin",
+      "split": "large_overlap",
+      "resolution": 8,
+      "calibration_scale_mm": 324.6551818847656,
+      "per_view_anchor_count": [
+        6503,
+        6589,
+        6538
+      ],
+      "directed_pairs": [
+        [
+          "0023",
+          "0024"
+        ],
+        [
+          "0024",
+          "0023"
+        ],
+        [
+          "0033",
+          "0023"
+        ]
+      ],
+      "vertices": 773204,
+      "triangles": 1482965,
+      "propagation_rounds": 10,
+      "volume_voxel_size": 0.002,
+      "tsdf_truncation": 0.01,
+      "depth_truncation": 4,
+      "depth_source": "official COLMAP initialization projected to the three input cameras"
+    },
+    "scan24/original": {
+      "metrics": {
+        "mean_d2s": 1.065365140752531,
+        "mean_s2d": 1.1330926414643538,
+        "overall": 1.0992288911084425
+      },
+      "scan": 24,
+      "method": "original",
+      "split": "large_overlap",
+      "resolution": 8,
+      "calibration_scale_mm": 324.6551818847656,
+      "per_view_anchor_count": [
+        9111,
+        9198,
+        9119
+      ],
+      "directed_pairs": [
+        [
+          "0023",
+          "0024"
+        ],
+        [
+          "0024",
+          "0023"
+        ],
+        [
+          "0033",
+          "0023"
+        ]
+      ],
+      "vertices": 775460,
+      "triangles": 1487797,
+      "propagation_rounds": 10,
+      "volume_voxel_size": 0.002,
+      "tsdf_truncation": 0.01,
+      "depth_truncation": 4,
+      "depth_source": "official COLMAP initialization projected to the three input cameras"
+    },
+    "scan83/angle": {
+      "metrics": {
+        "mean_d2s": 2.788201233776528,
+        "mean_s2d": 1.6051168133166938,
+        "overall": 2.196659023546611
+      },
+      "scan": 83,
+      "method": "angle",
+      "split": "large_overlap",
+      "resolution": 8,
+      "calibration_scale_mm": 243.23257446289062,
+      "per_view_anchor_count": [
+        5172,
+        5045,
+        4904
+      ],
+      "directed_pairs": [
+        [
+          "0023",
+          "0024"
+        ],
+        [
+          "0024",
+          "0023"
+        ],
+        [
+          "0033",
+          "0023"
+        ]
+      ],
+      "vertices": 525397,
+      "triangles": 976291,
+      "propagation_rounds": 10,
+      "volume_voxel_size": 0.002,
+      "tsdf_truncation": 0.01,
+      "depth_truncation": 4,
+      "depth_source": "official COLMAP initialization projected to the three input cameras"
+    },
+    "scan83/confidence": {
+      "metrics": {
+        "mean_d2s": 1.8728245545733238,
+        "mean_s2d": 1.975182157648744,
+        "overall": 1.924003356111034
+      },
+      "scan": 83,
+      "method": "confidence",
+      "split": "large_overlap",
+      "resolution": 8,
+      "calibration_scale_mm": 243.23257446289062,
+      "per_view_anchor_count": [
+        5172,
+        5045,
+        4904
+      ],
+      "directed_pairs": [
+        [
+          "0023",
+          "0024"
+        ],
+        [
+          "0024",
+          "0023"
+        ],
+        [
+          "0033",
+          "0023"
+        ]
+      ],
+      "vertices": 628955,
+      "triangles": 1165931,
+      "propagation_rounds": 10,
+      "volume_voxel_size": 0.002,
+      "tsdf_truncation": 0.01,
+      "depth_truncation": 4,
+      "depth_source": "official COLMAP initialization projected to the three input cameras"
+    },
+    "scan83/margin": {
+      "metrics": {
+        "mean_d2s": 1.3458041374953662,
+        "mean_s2d": 1.378631983905022,
+        "overall": 1.3622180607001941
+      },
+      "scan": 83,
+      "method": "margin",
+      "split": "large_overlap",
+      "resolution": 8,
+      "calibration_scale_mm": 243.23257446289062,
+      "per_view_anchor_count": [
+        5172,
+        5045,
+        4904
+      ],
+      "directed_pairs": [
+        [
+          "0023",
+          "0024"
+        ],
+        [
+          "0024",
+          "0023"
+        ],
+        [
+          "0033",
+          "0023"
+        ]
+      ],
+      "vertices": 369769,
+      "triangles": 689149,
+      "propagation_rounds": 10,
+      "volume_voxel_size": 0.002,
+      "tsdf_truncation": 0.01,
+      "depth_truncation": 4,
+      "depth_source": "official COLMAP initialization projected to the three input cameras"
+    },
+    "scan83/original": {
+      "metrics": {
+        "mean_d2s": 1.924082578201355,
+        "mean_s2d": 2.2047327172400486,
+        "overall": 2.064407647720702
+      },
+      "scan": 83,
+      "method": "original",
+      "split": "large_overlap",
+      "resolution": 8,
+      "calibration_scale_mm": 243.23257446289062,
+      "per_view_anchor_count": [
+        7369,
+        7184,
+        6920
+      ],
+      "directed_pairs": [
+        [
+          "0023",
+          "0024"
+        ],
+        [
+          "0024",
+          "0023"
+        ],
+        [
+          "0033",
+          "0023"
+        ]
+      ],
+      "vertices": 649952,
+      "triangles": 1207658,
+      "propagation_rounds": 10,
+      "volume_voxel_size": 0.002,
+      "tsdf_truncation": 0.01,
+      "depth_truncation": 4,
+      "depth_source": "official COLMAP initialization projected to the three input cameras"
+    }
+  },
+  "dpgs_training": {}
+}

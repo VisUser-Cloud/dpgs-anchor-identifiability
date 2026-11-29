@@ -1,0 +1,98 @@
+{
+  "scan24/angle": {
+    "d2s": {
+      "compared": 1781629,
+      "excluded_at_20mm": 3081,
+      "excluded_pct": 0.17293162605682777
+    },
+    "s2d": {
+      "compared": 3178926,
+      "excluded_at_20mm": 100410,
+      "excluded_pct": 3.1586139469745445
+    }
+  },
+  "scan24/confidence": {
+    "d2s": {
+      "compared": 1878154,
+      "excluded_at_20mm": 1615,
+      "excluded_pct": 0.08598868889345603
+    },
+    "s2d": {
+      "compared": 3178926,
+      "excluded_at_20mm": 102317,
+      "excluded_pct": 3.2186027608066374
+    }
+  },
+  "scan24/margin": {
+    "d2s": {
+      "compared": 1895092,
+      "excluded_at_20mm": 2373,
+      "excluded_pct": 0.12521819521163088
+    },
+    "s2d": {
+      "compared": 3178926,
+      "excluded_at_20mm": 101073,
+      "excluded_pct": 3.1794700474311135
+    }
+  },
+  "scan24/original": {
+    "d2s": {
+      "compared": 1899440,
+      "excluded_at_20mm": 3080,
+      "excluded_pct": 0.16215305563745103
+    },
+    "s2d": {
+      "compared": 3178926,
+      "excluded_at_20mm": 100835,
+      "excluded_pct": 3.171983242139012
+    }
+  },
+  "scan83/angle": {
+    "d2s": {
+      "compared": 614548,
+      "excluded_at_20mm": 189475,
+      "excluded_pct": 30.831603064366007
+    },
+    "s2d": {
+      "compared": 1501659,
+      "excluded_at_20mm": 426405,
+      "excluded_pct": 28.3955944725134
+    }
+  },
+  "scan83/confidence": {
+    "d2s": {
+      "compared": 823223,
+      "excluded_at_20mm": 0,
+      "excluded_pct": 0.0
+    },
+    "s2d": {
+      "compared": 1501659,
+      "excluded_at_20mm": 1371410,
+      "excluded_pct": 91.32632641631689
+    }
+  },
+  "scan83/margin": {
+    "d2s": {
+      "compared": 457090,
+      "excluded_at_20mm": 0,
+      "excluded_pct": 0.0
+    },
+    "s2d": {
+      "compared": 1501659,
+      "excluded_at_20mm": 1377158,
+      "excluded_pct": 91.70910306534306
+    }
+  },
+  "scan83/original": {
+    "d2s": {
+      "compared": 851632,
+      "excluded_at_20mm": 9,
+      "excluded_pct": 0.00105679448400248
+    },
+    "s2d": {
+      "compared": 1501659,
+      "excluded_at_20mm": 1369287,
+      "excluded_pct": 91.18494944591282
+    }
+  }
+}

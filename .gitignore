@@ -1,0 +1,19 @@
+# 复现输出
+results_reproduced/
+
+# 大数据与重建网格（未随仓库发布，见 README「数据与网格文件」）
+data/
+*.ply
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+~$*

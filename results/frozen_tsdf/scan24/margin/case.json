@@ -1,0 +1,33 @@
+{
+  "scan": 24,
+  "method": "margin",
+  "split": "large_overlap",
+  "resolution": 8,
+  "calibration_scale_mm": 324.6551818847656,
+  "per_view_anchor_count": [
+    6503,
+    6589,
+    6538
+  ],
+  "directed_pairs": [
+    [
+      "0023",
+      "0024"
+    ],
+    [
+      "0024",
+      "0023"
+    ],
+    [
+      "0033",
+      "0023"
+    ]
+  ],
+  "vertices": 773204,
+  "triangles": 1482965,
+  "propagation_rounds": 10,
+  "volume_voxel_size": 0.002,
+  "tsdf_truncation": 0.01,
+  "depth_truncation": 4,
+  "depth_source": "official COLMAP initialization projected to the three input cameras"
+}

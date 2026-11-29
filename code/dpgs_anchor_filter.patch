@@ -1,0 +1,45 @@
+diff --git a/train.py b/train.py
+--- a/train.py
++++ b/train.py
+@@ -33,6 +33,7 @@
+ except ImportError:
+     TENSORBOARD_FOUND = False
+ import torch.nn.functional as F
++from training_anchor_filter import filter_seeds
+ 
+ 
+ def setup_seed(seed):
+@@ -302,6 +303,12 @@
+         if iteration > args.normal_guided_start_iter and ncc_confidence_all is not None:
+             ncc_confidence_mean = torch.mean(ncc_confidence_all.reshape(image_height, image_width, 3).permute(2, 0, 1), dim=0, keepdim=True)
+             depth_mask = (ncc_confidence_mean > args.ncc_confidence_threshold).float()
++            if args.anchor_rank != "original" and depth_mask.any():
++                depth_mask, _ = filter_seeds(
++                    depth_mask, ncc_confidence_mean, render_pkg, pixels, gt_image,
++                    nearest_image, viewpoint_cam, nearest_cam, ref_to_neareast_r,
++                    ref_to_neareast_t, args.anchor_rank, args.anchor_retention, patch_size,
++                )
+             intrinsic, extrinsic = viewpoint_cam.get_calib_matrix_nerf()
+ 
+             if depth_mask.sum()>0:
+@@ -330,7 +337,7 @@
+                         depth_mask_tmp = torch.mean(depth_mask_candidates * gt_normal_edge.unsqueeze(1), dim=1, keepdim=False)
+                         depth_mask_tmp = (depth_mask_tmp > 0.01).float()
+                     # print(f"depth propagation time: {time.time()-start_time:.4f} seconds")
+-                normal_guided_depth_loss = torch.sum(torch.abs(depth - depth_pred) * depth_mask_tmp) / torch.sum(depth_mask_tmp)
++                normal_guided_depth_loss = torch.sum(torch.abs(depth - depth_pred) * depth_mask_tmp) / torch.sum(depth_mask_tmp).clamp_min(1)
+                 normal_guided_depth_loss = normal_guided_depth_loss * args.normal_guided_depth_weight
+                 loss += normal_guided_depth_loss
+ 
+@@ -565,7 +572,11 @@
+     parser.add_argument("--ncc_confidence_threshold", type=float, default=0.6)
+     parser.add_argument("--normal_guided_depth_weight", type=float, default=0.5)
+     parser.add_argument("--depth_propagation_iters", type=int, default=10)
++    parser.add_argument("--anchor_rank", choices=["original", "confidence", "angle", "margin"], default="original")
++    parser.add_argument("--anchor_retention", type=float, default=0.70)
+     args = parser.parse_args(sys.argv[1:])
++    if not 0 < args.anchor_retention <= 1:
++        parser.error("--anchor_retention must be in (0, 1]")
+     args.save_iterations.append(args.iterations)
+ 
+     args.densify_until_iter = 7000

@@ -1,0 +1,30 @@
+{
+  "focal_pixels": 600.0,
+  "width": 384,
+  "height": 160,
+  "baselines_m": [
+    0.0,
+    0.03,
+    0.09,
+    0.2
+  ],
+  "true_depth_m": 1.0,
+  "seed_values": [
+    11,
+    31,
+    52,
+    73,
+    95,
+    117
+  ],
+  "textures": [
+    "aperiodic",
+    "periodic",
+    "weak"
+  ],
+  "capture_noise_sigma": 0.005,
+  "check_pure_rotation": "all seven patch costs equal with co-located cameras",
+  "device": "cuda",
+  "torch": "2.13.0+cu126",
+  "gpu": "NVIDIA GeForce RTX 3050 Laptop GPU"
+}
