@@ -2,6 +2,12 @@
 
 **Small-Parallax Depth-Anchor Identifiability for Gaussian Surface Reconstruction**
 
+<p align="left">
+  <a href="https://github.com/VisUser-Cloud/dpgs-anchor-identifiability/releases"><img src="https://img.shields.io/github/v/release/VisUser-Cloud/dpgs-anchor-identifiability?label=release" alt="release"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/github/license/VisUser-Cloud/dpgs-anchor-identifiability" alt="license"></a>
+  <img src="https://img.shields.io/github/languages/top/VisUser-Cloud/dpgs-anchor-identifiability" alt="language">
+</p>
+
 稀疏视角、短基线的三维重建里，一个点的深度即使估错，也可能在其它视角上拿到很高的图像匹配分。DP-GS 一类方法会把这类点当作「深度锚点」，用它们推算周围像素的深度，锚点的误差也随之扩散到整个表面。
 
 本仓库研究一个更基础的问题：**给定一个锚点，能否判断它和邻近候选深度是可区分的？** 做法是固定局部法线、沿视线双向小幅扰动候选深度，用「最优备选深度与当前深度的匹配代价差」（cost margin）衡量可辨识性，并在三相机受控仿真与 DTU 实拍数据（`scan24`、`scan83`）上检验它作为筛选判据的价值。
